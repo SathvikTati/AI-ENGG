@@ -569,33 +569,3 @@ np.ones(shape)         # filled with 1
 > 7. **`(3, 2)`**
 > 8. **Sums each column** (collapses the row axis → shape `(3,)` for a `(2,3)` input)
 
----
-
-## 17. Learning order (don't skip ahead)
-
-1. Scalars, vectors, matrices — representation
-2. Tensors and axes — multi-dimensional thinking
-3. `shape` / `ndim` / `size` / `reshape` / `expand_dims` / `squeeze`
-4. Indexing and slicing
-5. Axis operations + broadcasting
-6. Linear algebra — dot product, matmul, transpose
-7. PyTorch / TensorFlow tensors
-
-> [!quote] The one skill to build
-> Create NumPy arrays and **predict their shape before running the code**. Once that is automatic, PyTorch tensors, batches, layers and model inputs stop being guesswork.
-
----
-
-## Quick recall table
-
-| Term | Remember as |
-|---|---|
-| Scalar | one value, 0 axes |
-| Vector | one axis |
-| Matrix | two axes |
-| Tensor | any number of axes |
-| Dimension (`ndim`) | **how many** axes |
-| Shape | **how big** each axis is |
-| Size | total elements |
-| Indexing | one index per axis |
-| Axis in a reduction | the axis that disappears |
