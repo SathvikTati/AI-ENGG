@@ -1,7 +1,11 @@
 ---
-title: "Scalars, Vectors, Matrices, Tensors, Shapes & Indexing"
+title: Scalars, Vectors, Matrices, Tensors, Shapes & Indexing
 topic: Linear Algebra Foundations
-tags: [ai-engg, linear-algebra, numpy, tensors]
+tags:
+  - ai-engg
+  - linear-algebra
+  - numpy
+  - tensors
 created: 2026-12-14
 ---
 

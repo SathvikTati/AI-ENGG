@@ -13,10 +13,11 @@ Every topic is written as a self-contained Obsidian note with **runnable Python*
 | Note | Covers |
 |---|---|
 | [Scalars, Vectors, Matrices & Tensors](Mathematics%2C%20Statistics%20%26%20Optimization%20for%20AI/Scalars%2C%20Vectors%2C%20Matrices%20%26%20Tensors.md) | `ndim` / `shape` / `size`, indexing, slicing, axis operations, broadcasting, transpose, `expand_dims` / `squeeze`, and how it all shows up as tensor shapes in a neural network |
+| [Vector Operations, Norms, Distances & Cosine Similarity](Mathematics%2C%20Statistics%20%26%20Optimization%20for%20AI/Vector%20Operations%2C%20Norms%2C%20Distances%20%26%20Cosine%20Similarity.md) | Addition, scaling, elementwise products, the dot product and its geometry, L1/L2/L∞ norms, Euclidean / Manhattan / Minkowski / Chebyshev distances, projections, and cosine similarity behind embeddings and RAG |
 
 ### Planned
 
-- Linear algebra — dot products, matrix multiplication, norms, eigenvectors
+- Linear algebra — matrix multiplication, determinants, eigenvectors, SVD
 - Calculus for ML — derivatives, gradients, the chain rule, backpropagation by hand
 - Probability & statistics — distributions, Bayes, expectation, variance
 - Optimization — gradient descent, learning rates, convergence
